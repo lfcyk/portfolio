@@ -2,7 +2,7 @@ import EducationCard from '../education/card'
 import monbuLogo from "../../images/mextlogo.jpg"
 import uTorontoLogo from "../../images/university_of_toronto_logo.jpg"
 import { Separator } from '../ui/separator'
-import { SiMeta } from 'react-icons/si'
+import metaLogo from "../../images/meta_logo.jpg"
 
 const selfDrivingCertificateUrl = 'https://www.coursera.org/account/accomplishments/specialization/YTHG84I56FLB'
 const metaCertificateUrl = 'https://www.coursera.org/account/accomplishments/specialization/certificate/XH9SKM26RHI0'
@@ -20,8 +20,8 @@ const awards = {
         },
         {
             'schoolName':"Meta Full-Stack Developer Specialization",
-            'schoolIcon':SiMeta,
-            'schoolIconClassName':"h-12 w-16 text-[#0866FF]",
+            'schoolPicture':metaLogo,
+            'schoolPictureWrapperClassName':"m-2",
             'major':"Meta | Coursera",
             'attendedYear':"Certificate",
             'credentialUrl':metaCertificateUrl,
@@ -47,8 +47,8 @@ const awards = {
         },
         {
             'schoolName':"Meta フルスタック開発者専門プログラム",
-            'schoolIcon':SiMeta,
-            'schoolIconClassName':"h-12 w-16 text-[#0866FF]",
+            'schoolPicture':metaLogo,
+            'schoolPictureWrapperClassName':"m-2",
             'major':"Meta | Coursera",
             'attendedYear':"修了証",
             'credentialUrl':metaCertificateUrl,

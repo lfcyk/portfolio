@@ -5,14 +5,22 @@ import ExperienceCard from './card'
 import HCILogo from "../../images/hareharelogo.jpg"
 import Harekbshk from "../../images/harelogo.webp"
 import Komatsulogo from "../../images/komatsulogo.png"
+import capgeminiLogo from "../../images/capgemini.jpg"
+
 import { Separator } from '../ui/separator'
 
 const experience = {
     english: [
         {
+            'companyName': 'Capgemini Japan',
+            'roleAndDuration': '(ADAS Software Engineer, Jan 2027 - Present)',
+            'companyLogo': capgeminiLogo,
+            'jobdesc': ['Develop and evaluate ADAS/AD software'],
+        },
+        {
             'companyName': 'Komatsu Kaihatsu Kogyo',
             'roleAndDuration': '(Embedded Software Engineer, Apr 2025 - Present)',
-            'jobdesc': ['Develop model-based hybrid vehicle controls using MATLAB/Simulink.', 'Verify embedded software through MIL, SIL, and HIL testing.'],
+            'jobdesc': ['Develop model-based hybrid/electric vehicle controls.', 'Verify and validate software through MIL, SIL, and HIL testing.'],
             'companyLogo': Komatsulogo,
         },
         {
@@ -30,6 +38,12 @@ const experience = {
         
     ],
     japanese: [
+        {
+            'companyName': 'キャップジェミニ・ジャパン',
+            'roleAndDuration': '(ADASソフトウェアエンジニア, 2027年01月～)',
+            'companyLogo': capgeminiLogo,
+            'jobdesc': ['ADAS/ADソフトウェアの開発・評価'],
+        },
         {
             'companyName': '小松開発工業株式会社',
             'roleAndDuration': '(組込みエンジニア, 2025年04月～)',
@@ -53,8 +67,8 @@ const experience = {
 
 function Experience({language}) {
     const [showInternship, setShowInternship] = useState(false)
-    const mainExperience = experience[language].slice(0, 2)
-    const internship = experience[language].slice(2)
+    const mainExperience = experience[language].slice(0, 3)
+    const internship = experience[language].slice(3)
     return (
         <div className="education flex flex-col gap-5 md:h-screen justify-center items-start ">
             <h2 className="text-2xl">

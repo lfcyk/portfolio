@@ -106,20 +106,17 @@ return (
 					}
 				</h1>
 				<p className="my-0 w-fit text-right">
-					{
-						language=='japanese'?
+					{language === 'japanese' ? (
 						<span>
-							モデルベース開発と制御システム検証の経験を持つ<br className="flex"/>
-							<span className="text-primary">自動車ソフトウェアエンジニア</span>です。<br className="flex"/>
-							<span className="text-primary">ADAS</span>に情熱を持ち、より安全でスマートな<br className="flex"/>
-							モビリティの実現に貢献したいと考えています。
+							自動車ソフトウェアエンジニア <span className="text-primary">@キャップジェミニ</span>
+								<br/> ADAS・自動運転 | 文部科学省奨学生 <br/> 日本語能力試験N1
 						</span>
-						:
+					) : (
 						<span>
-							an <span className="text-primary">automotive software engineer</span> with experience in model-based development and control-system verification. I am passionate about <span className="text-primary">ADAS</span> and excited to contribute to safer, smarter mobility.
+							Automotive Software Engineer <span className="text-primary">@Capgemini</span>
+							<br/> ADAS & Autonomous Driving | MEXT Scholar <br/> JLPT N1
 						</span>
-					}
-					
+					)}
 				</p>
 				<div className="flex flex-row items-center gap-1 mt-5 max-lg:text-primary">
 					<a href="https://www.linkedin.com/in/willa-waliyadin-07b709118/" className="text-5xl btn-ghost group transition duration-300 hover:text-primary p-2">

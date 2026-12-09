@@ -9,10 +9,13 @@ return (
 		<div className="company__description">
 			<h3 className="company-name font-bold text-lg">{props.companyName}</h3> 
 			<span className="font-thin text-base-content text-base">{props.roleAndDuration}</span>
-			<ul className="mt-2 list-disc space-y-1 pl-5">
-				{(Array.isArray(props.jobdesc) ? props.jobdesc : [props.jobdesc]).map((item) => (
-					<li key={item}>{item}</li>
-				))}
+			<ul className="mt-1 list-disc pl-5 text-sm text-base-content">
+				{(() => {
+					const items = Array.isArray(props.jobdesc) ? props.jobdesc : [props.jobdesc];
+					return items && items.length > 0 
+						? items.map((item, index) => <li key={index}>{item}</li>)
+						: null;
+				})()}
 			</ul>
 		</div>
 	</div>
