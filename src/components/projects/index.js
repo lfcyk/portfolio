@@ -27,12 +27,26 @@ import hayfThumb from '@/images/hayf-thumbnail.png'
 import wectTgThumb from '@/images/wect-tg-thumbnail.png'
 import izmidioThumb from '@/images/izmi-dio-thumbnail.gif'
 import portfolThumb from '@/images/portfolio-thumbnail.gif'
+import carlaThumb from '@/images/control.gif'
 
 const topProjects = [
+  {
+    'name': 'CARLA Lane Detection & Vehicle Control',
+    'thumbnail': carlaThumb,
+    'stack': 'Python, CARLA, OpenCV, Pure Pursuit, PID',
+    'description': 'Camera-based lane detection with lateral and longitudinal vehicle control, evaluated in simulation.',
+    'links': [
+      {
+        'icon': <LuGithub/>,
+        'link':'https://github.com/lfcyk/CARLA-Lane-Detection-and-Vehicle-Control',
+      },
+    ],
+  },
   {
     'name': 'Kana Sprint',
     'thumbnail': kanasprintThumb,
     'stack': 'Nextjs, MongoDB, GSAP',
+    'description': 'A competitive Japanese-learning game with timed challenges and a global leaderboard.',
     'links': [
       {
         'icon': <LuGithub/>,
@@ -176,6 +190,7 @@ export default function Projects({language}) {
                               <Separator className='mb-4 mt-8'/>
                               <h1 className="text-base-content text-2xl mb-2 text-center">{project.name}</h1>
                               <p className="text-base-content text-center">{project.stack}</p>
+                              {project.description && <p className="text-base-content/70 text-center text-sm mt-3 max-w-xs">{project.description}</p>}
                             </div>
                             <div className="flex flex-row w-full text-base-content  text-3xl justify-center gap-8">
                               {

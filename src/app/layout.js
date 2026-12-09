@@ -2,7 +2,7 @@ import './globals.css'
 
 export const metadata = {
   title: 'Willa Waliyadin',
-  description: 'a software engineer portfolio',
+  description: 'Automotive software engineer specializing in model-based development, control-system verification, and ADAS.',
 }
 
 export default function RootLayout({ children }) {

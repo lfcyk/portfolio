@@ -8,8 +8,8 @@ const education = {
         {
             'schoolName': "National Institute of Technology, Numazu College",
             'schoolPicture': nitnclogo,
-            'major':"Associate in Control and Computer Engineering",
-            'attendedYear':"2020/04~2023/03",
+            'major':"KOSEN Diploma, Control and Computer Engineering",
+            'attendedYear':"Apr 2020 - Mar 2023",
         },
         {
             'schoolName': "Tokyo Japanese Language Education Center",

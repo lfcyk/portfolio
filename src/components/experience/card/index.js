@@ -2,14 +2,18 @@ import Image from 'next/image'
 
 export default function ExperienceCard(props) {
 return (
-	<div className="card company flex flex-col lg:flex-row gap-5 items-start lg:items-center">
-		<div className="company__header min-w-[70px] pt-3">
+	<div className="card company flex flex-col lg:flex-row gap-5 items-start">
+		<div className="company__header min-w-[70px] pt-1">
 			<Image src={props.companyLogo} width={70} alt={`logo of ${props.companyName}`}/>
 		</div>
 		<div className="company__description">
 			<h3 className="company-name font-bold text-lg">{props.companyName}</h3> 
 			<span className="font-thin text-base-content text-base">{props.roleAndDuration}</span>
-			<p>{props.jobdesc} </p>
+			<ul className="mt-2 list-disc space-y-1 pl-5">
+				{(Array.isArray(props.jobdesc) ? props.jobdesc : [props.jobdesc]).map((item) => (
+					<li key={item}>{item}</li>
+				))}
+			</ul>
 		</div>
 	</div>
 	)

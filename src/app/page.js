@@ -62,10 +62,10 @@ export default function Home({initJp}) {
 
 	const getscroll = () => {
 		const scroll = Math.abs((ref.current.getBoundingClientRect().top - ref.current.offsetTop));
-		const page = Math.round(scroll/window.innerHeight);
+		const page = Math.min(4, Math.max(0, Math.round(scroll/window.innerHeight)));
 		
 		setCurrentPage(page);
-		setBackground(page>4? 0:page);
+		setBackground(page);
 	};
 
 	const scrollTo = (elementId) => {
@@ -79,7 +79,7 @@ export default function Home({initJp}) {
 				
 				onScroll={getscroll}
 				>
-				<Greeting language={language}/>
+				<Greeting language={language} currentPage={currentPage}/>
 				<div className='h-screen w-[100vh] sticky top-0 hidden xl:block'>
 					<Image
 							src={bgArray[background].src} 

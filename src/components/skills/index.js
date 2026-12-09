@@ -18,11 +18,23 @@ import postgre from "@/images/tech-logo/PostgresSQL.svg";
 import vite from "@/images/tech-logo/PostgresSQL.svg";
 import react from "@/images/tech-logo/React.svg";
 import dart from "@/images/tech-logo/Dart.svg";
+import cpp from "@/images/tech-logo/CPlusPlus.svg";
+import python from "@/images/tech-logo/Python.svg";
+import matlab from "@/images/tech-logo/MATLAB.svg";
+import verification from "@/images/tech-logo/Verification.svg";
+import carla from "@/images/tech-logo/CARLA.png";
+import opencv from "@/images/tech-logo/OpenCV.svg";
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
 import Flag from "react-world-flags";
 
 const techstack = [
+  { 'name': 'C / C++', 'logo': cpp },
+  { 'name': 'Python', 'logo': python },
+  { 'name': 'MATLAB / Simulink', 'logo': matlab },
+  { 'name': 'MIL / SIL / HIL', 'logo': verification },
+  { 'name': 'CARLA', 'logo': carla },
+  { 'name': 'OpenCV', 'logo': opencv },
   {
     'name': 'HTML',
     'logo': html
@@ -101,11 +113,7 @@ export default function Skills({language, isDarkMode}) {
               <Card key={tech.name} className={`${isDarkMode? 'bg-neutral hover:bg-primary-content' : 'hover:bg-[color:var(--vista-blue)] bg-primary'} w-[6rem] select-none`}>
                 <div className=' flex flex-col justify-center items-center gap-2 m-3 text-neutral-content'>
                   <div className="">
-                    <Image
-                      src={tech.logo}
-                      alt={tech.name}
-                      height={40}
-                    />
+                    <Image src={tech.logo} alt={`${tech.name} logo`} height={40} className="h-10 w-10 object-contain" />
                   </div>
                   <div className="text-center min-w-fit justify-self-end text-sm">
                     {tech.name}
@@ -142,7 +150,7 @@ export default function Skills({language, isDarkMode}) {
                 {
                   language=='japanese'
                   ?'ビジネス'
-                  :'Fluent'
+                  :'TOEIC 895'
                 }
               </span>
             </div>
