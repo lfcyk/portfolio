@@ -28,7 +28,7 @@ import wectTgThumb from '@/images/wect-tg-thumbnail.png'
 import izmidioThumb from '@/images/izmi-dio-thumbnail.gif'
 import portfolThumb from '@/images/portfolio-thumbnail.gif'
 import carlaThumb from '@/images/control.gif'
-import littlePlanetThumb from '@/images/little-planet-walk-thumbnail.png'
+import littlePlanetThumb from '@/images/little-planet-walk.gif'
 
 const topProjects = [
   {
