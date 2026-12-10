@@ -52,6 +52,11 @@ export default function Home({initJp}) {
 	];
 
 	const language = japaneseMode? 'japanese' : 'english';
+
+	// Keep <html lang> in sync with the selected language (EN/JP toggle and /jp route).
+	useEffect(() => {
+		document.documentElement.lang = japaneseMode ? 'ja' : 'en';
+	}, [japaneseMode]);
 	
 	const changeTheme = () => {
 		setDarkMode(!darkMode);

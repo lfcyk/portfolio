@@ -13,7 +13,7 @@ const experience = {
     english: [
         {
             'companyName': 'Capgemini Japan',
-            'roleAndDuration': '(ADAS Software Engineer, Jan 2027 - Present)',
+            'roleAndDuration': '(ADAS Software Engineer, Starting Jan 2027)',
             'companyLogo': capgeminiLogo,
             'jobdesc': ['Develop and evaluate ADAS/AD software'],
         },
@@ -40,7 +40,7 @@ const experience = {
     japanese: [
         {
             'companyName': 'キャップジェミニ・ジャパン',
-            'roleAndDuration': '(ADASソフトウェアエンジニア, 2027年01月～)',
+            'roleAndDuration': '(ADASソフトウェアエンジニア, 2027年01月入社予定)',
             'companyLogo': capgeminiLogo,
             'jobdesc': ['ADAS/ADソフトウェアの開発・評価'],
         },

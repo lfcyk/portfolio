@@ -28,8 +28,28 @@ import wectTgThumb from '@/images/wect-tg-thumbnail.png'
 import izmidioThumb from '@/images/izmi-dio-thumbnail.gif'
 import portfolThumb from '@/images/portfolio-thumbnail.gif'
 import carlaThumb from '@/images/control.gif'
+import littlePlanetThumb from '@/images/little-planet-walk.gif'
 
 const topProjects = [
+  {
+    'name': 'Little Planet Walk',
+    'thumbnail': littlePlanetThumb,
+    'stack': 'Javascript, Three.js, Vite',
+    'description': {
+      'english': 'A 3D little-planet ride on a Vespa through the places of my life so far, from Kuningan to Yokohama. Works on phones too.',
+      'japanese': 'ベスパに乗って、クニンガンから横浜まで、これまで過ごした場所を巡る小さな惑星の3Dウェブ作品。スマホでも遊べます。',
+    },
+    'links': [
+      {
+        'icon': <LuGithub/>,
+        'link':'https://github.com/lfcyk/little-planet-walk/',
+      },
+      {
+        'icon': <LuExternalLink/>,
+        'link':'https://lfcyk.github.io/little-planet-walk/',
+      },
+    ],
+  },
   {
     'name': 'CARLA Lane Detection & Vehicle Control',
     'thumbnail': carlaThumb,
@@ -65,7 +85,7 @@ const topProjects = [
     'links': [
       {
         'icon': <LuGithub/>,
-        'link':'https://github.com/lfcyk/portfolio/tree/nextjs',
+        'link':'https://github.com/lfcyk/portfolio',
       },
       {
         'icon': <LuExternalLink/>,
@@ -190,7 +210,7 @@ export default function Projects({language}) {
                               <Separator className='mb-4 mt-8'/>
                               <h1 className="text-base-content text-2xl mb-2 text-center">{project.name}</h1>
                               <p className="text-base-content text-center">{project.stack}</p>
-                              {project.description && <p className="text-base-content/70 text-center text-sm mt-3 max-w-xs">{project.description}</p>}
+                              {project.description && <p className="text-base-content/70 text-center text-sm mt-3 max-w-xs">{typeof project.description === 'string' ? project.description : project.description[language=='japanese' ? 'japanese' : 'english']}</p>}
                             </div>
                             <div className="flex flex-row w-full text-base-content  text-3xl justify-center gap-8">
                               {
