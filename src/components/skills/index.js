@@ -26,7 +26,7 @@ import carla from "@/images/tech-logo/CARLA.png";
 import opencv from "@/images/tech-logo/OpenCV.svg";
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
-import Flag from "react-world-flags";
+import Flag from "@/components/flag";
 
 const techstack = [
   { 'name': 'C / C++', 'logo': cpp },
