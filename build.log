@@ -1,30 +1,0 @@
-
-> portfolio@0.1.0 build
-> next build
-
-   Creating an optimized production build ...
- ✓ Compiled successfully
-   Linting and checking validity of types ...
-   Collecting page data ...
-   Generating static pages (0/6) ...
-   Generating static pages (1/6) 
-   Generating static pages (2/6) 
-   Generating static pages (4/6) 
- ✓ Generating static pages (6/6) 
-   Finalizing page optimization ...
-   Collecting build traces ...
-
-Route (app)                              Size     First Load JS
-┌ ○ /                                    153 B          1.36 MB
-├ ○ /_not-found                          876 B          81.5 kB
-├ ○ /en                                  153 B          1.36 MB
-└ ○ /jp                                  153 B          1.36 MB
-+ First Load JS shared by all            80.6 kB
-  ├ chunks/864-9f8431ed9c261f2b.js       27.5 kB
-  ├ chunks/fd9d1056-1a659a0efaaf810c.js  51.1 kB
-  ├ chunks/main-app-6fd27e79a4be0b9a.js  231 B
-  └ chunks/webpack-861b545a53719e7d.js   1.81 kB
-
-
-○  (Static)  automatically rendered as static HTML (uses no initial props)
-

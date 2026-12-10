@@ -58,7 +58,7 @@ return (
 			}}
 			className="flex xl:hidden"
 		/>
-		<div className="absolute top-[84px] inset-x-3 md:inset-x-9 z-20 pointer-events-none">
+		<div className="fixed md:absolute top-[84px] inset-x-3 md:inset-x-9 z-20 pointer-events-none">
 			<div key={`${language}-${currentPage}`} className="section-popup-enter relative overflow-hidden rounded-2xl border border-white/15 bg-base-100/80 max-xl:bg-black/50 max-xl:text-white backdrop-blur-xl shadow-2xl shadow-black/20">
 				<div className="relative flex items-center gap-3 p-4">
 					<div className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border ${section.accent}`}>
