@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Willa Waliyadin – Portfolio
 
-## Getting Started
+Personal portfolio site, in English and Japanese. Live at **https://lfcyk.vercel.app**.
 
-First, run the development server:
+It covers experience, education and awards, projects, skills and contact details, with a dark/light theme toggle and an EN/JP language toggle. `/en` opens in English and `/jp` opens in Japanese.
+
+## Stack
+
+- [Next.js](https://nextjs.org/) (app router) and React
+- [Tailwind CSS](https://tailwindcss.com/) with [daisyUI](https://daisyui.com/) and a few [shadcn/ui](https://ui.shadcn.com/) components
+- Deployed on [Vercel](https://vercel.com/)
+
+## Running locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Where things live
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- `src/app/` – the page and the `/en` and `/jp` routes
+- `src/components/` – one folder per section; the English and Japanese text sits inline in each component
+- `src/images/` – logos, project thumbnails and section backgrounds
+- `public/files/` – resume and project slides

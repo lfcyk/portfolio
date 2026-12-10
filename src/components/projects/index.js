@@ -65,7 +65,7 @@ const topProjects = [
     'links': [
       {
         'icon': <LuGithub/>,
-        'link':'https://github.com/lfcyk/portfolio/tree/nextjs',
+        'link':'https://github.com/lfcyk/portfolio',
       },
       {
         'icon': <LuExternalLink/>,
