@@ -19,7 +19,7 @@ const experience = {
         },
         {
             'companyName': 'Komatsu Kaihatsu Kogyo',
-            'roleAndDuration': '(Embedded Software Engineer, Apr 2025 - Present)',
+            'roleAndDuration': '(Embedded Software Engineer, Apr 2025 - Dec 2026)',
             'jobdesc': ['Develop model-based hybrid/electric vehicle controls.', 'Verify and validate software through MIL, SIL, and HIL testing.'],
             'companyLogo': Komatsulogo,
         },
@@ -46,7 +46,7 @@ const experience = {
         },
         {
             'companyName': '小松開発工業株式会社',
-            'roleAndDuration': '(組込みエンジニア, 2025年04月～)',
+            'roleAndDuration': '(組込みエンジニア, 2025年04月～2026年12月)',
             'jobdesc': ['MATLAB/Simulinkを用いたハイブリッド車両制御のモデルベース開発', 'MIL・SIL・HILによる組込みソフトウェア検証'],
             'companyLogo': Komatsulogo,
         },
