@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import {ImMenu} from 'react-icons/im'
-import Flag from 'react-world-flags'
+import Flag from '@/components/flag'
 import { Separator } from '../ui/separator';
 
 const menuArray = {
