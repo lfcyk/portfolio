@@ -2,7 +2,6 @@
 import dynamic from 'next/dynamic'
 import Image from 'next/image'
 import { useRef, useEffect, useState } from "react";
-import useScrollSnap from "react-use-scroll-snap";
 
 import Greeting from "../components/greeting"
 import Education from "../components/education"
