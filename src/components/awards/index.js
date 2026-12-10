@@ -75,7 +75,7 @@ function Awards({language}) {
                 }
             </h2>
             <Separator/>
-            <div className="flex flex-col">
+            <div className="flex flex-col gap-1">
                 {
                     awards[language].map((award) => {
                         return <EducationCard 

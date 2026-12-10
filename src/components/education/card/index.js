@@ -1,7 +1,9 @@
 import Image from 'next/image'
+import { ExternalLink } from 'lucide-react'
 
 export default function EducationCard(props) {
   const SchoolIcon = props.schoolIcon
+  const hasCredential = Boolean(props.credentialUrl)
 
   return (
     <div className="card school flex flex-col lg:flex-row gap-5 justify-start items-start lg:items-center ">
@@ -16,19 +18,23 @@ export default function EducationCard(props) {
                 )}
             </div>
             <div className="school__description">
-                <h3 className="font-bold text-lg">{props.schoolName}</h3>
+                <h3 className="font-bold text-lg">
+                    {hasCredential ? (
+                        <a
+                            href={props.credentialUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title={props.credentialLabel || 'View certificate'}
+                            className="inline-flex items-center gap-1.5 transition-opacity hover:opacity-70"
+                        >
+                            <span>{props.schoolName}</span>
+                            <ExternalLink size={16} className="text-primary shrink-0" aria-hidden="true" />
+                        </a>
+                    ) : (
+                        props.schoolName
+                    )}
+                </h3>
                 <p className="font-thin text-base-content text-base">{props.major}, <span className="duration">{props.attendedYear}</span></p>
-                {props.credentialUrl && (
-                    <a
-                        href={props.credentialUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-1 inline-flex text-sm font-medium text-primary underline underline-offset-4 transition-opacity hover:opacity-70"
-                    >
-                        {props.credentialLabel || 'View certificate'}
-                        <span className="ml-1" aria-hidden="true">↗</span>
-                    </a>
-                )}
             </div>
     </div>
   )
