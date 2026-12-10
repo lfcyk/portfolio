@@ -42,6 +42,12 @@ const menuArray = {
 	]
 };
 
+const externalLink = {
+	'href': 'https://lfcyk.github.io/little-planet-walk/',
+	'english': 'little planet walk',
+	'japanese': 'リトルプラネットウォーク',
+};
+
 function NavBar(props) {
 	const [showMobileMenu, setShowMobileMenu] = useState(false);
 	return (
@@ -68,7 +74,11 @@ function NavBar(props) {
 								)
 							})
 						}
-						
+						<div className='hidden lg:flex mx-1'>
+							<li><a href={externalLink.href} target='_blank' rel='noopener noreferrer'>
+								{externalLink[props.language]}
+							</a></li>
+						</div>
 
 						<div className=' flex flex-row justify-center items-center gap-2 ml-7'>
 							<label className="cursor-pointer grid place-items-center">
@@ -138,6 +148,16 @@ function NavBar(props) {
 							)
 						})
 					}
+					<a
+						className='py-8 text-center'
+						href={externalLink.href}
+						target='_blank'
+						rel='noopener noreferrer'
+						onClick={() => setShowMobileMenu(false)}
+					>
+						{externalLink[props.language]}
+					</a>
+					<Separator/>
 				</div>
 				:
 				''
