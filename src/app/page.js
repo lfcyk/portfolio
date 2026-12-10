@@ -19,6 +19,8 @@ import Contact from '@/components/contact/page';
 
 const NavBar = dynamic(() => import('../components/navbar'), { ssr: false })
 
+const sectionIds = ['experience', 'education', 'projects', 'skills', 'contact'];
+
 export default function Home({initJp}) {
 	const ref = useRef();	
 	const [darkMode, setDarkMode] = useState(true);
@@ -59,10 +61,32 @@ export default function Home({initJp}) {
 		setJapaneseMode(!japaneseMode);
 	}
 
-	const getscroll = () => {
-		const scroll = Math.abs((ref.current.getBoundingClientRect().top - ref.current.offsetTop));
-		const page = Math.min(4, Math.max(0, Math.round(scroll/window.innerHeight)));
-		
+	const getscroll = (event) => {
+		const container = event.currentTarget;
+		const scrollTop = container.scrollTop;
+
+		// The last (Contact) section is often shorter than the viewport on
+		// mobile, so it can never reach the top. Snap to it when scrolled to the bottom.
+		if (scrollTop + container.clientHeight >= container.scrollHeight - 4) {
+			setCurrentPage(sectionIds.length - 1);
+			setBackground(sectionIds.length - 1);
+			return;
+		}
+
+		// Sections have different heights on mobile, so instead of assuming
+		// each one is exactly one viewport tall, find the last section whose
+		// top has entered the upper portion of the viewport. Using a fraction
+		// of the viewport (rather than the exact top) makes tall sections
+		// (Experience, Education, Projects) flip a little earlier so the
+		// indicator doesn't lag behind.
+		const threshold = container.clientHeight * 0.25;
+		let page = 0;
+		for (let i = 0; i < sectionIds.length; i++) {
+			const el = document.getElementById(sectionIds[i]);
+			if (el && el.offsetTop <= scrollTop + threshold) {
+				page = i;
+			}
+		}
 		setCurrentPage(page);
 		setBackground(page);
 	};
