@@ -77,6 +77,8 @@ const Carousel = React.forwardRef((
       return
     }
 
+    // Sync the scroll-button state once the Embla API is ready (shadcn/ui pattern).
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     onSelect(api)
     api.on("reInit", onSelect)
     api.on("select", onSelect)
