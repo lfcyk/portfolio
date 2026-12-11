@@ -28,12 +28,12 @@ import wectTgThumb from '@/images/wect-tg-thumbnail.png'
 import izmidioThumb from '@/images/izmi-dio-thumbnail.gif'
 import portfolThumb from '@/images/portfolio-thumbnail.gif'
 import carlaThumb from '@/images/control.gif'
-import littlePlanetThumb from '@/images/little-planet-walk.gif'
+import willasWorldThumb from '@/images/willas-world.gif'
 
 const topProjects = [
   {
-    'name': 'Little Planet Walk',
-    'thumbnail': littlePlanetThumb,
+    'name': "Willa's World",
+    'thumbnail': willasWorldThumb,
     'stack': 'Javascript, Three.js, Vite',
     'description': {
       'english': 'A 3D little-planet ride on a Vespa through the places of my life so far, from Kuningan to Yokohama. Works on phones too.',
