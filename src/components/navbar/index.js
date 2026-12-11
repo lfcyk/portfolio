@@ -44,8 +44,8 @@ const menuArray = {
 
 const externalLink = {
 	'href': 'https://lfcyk.github.io/little-planet-walk/',
-	'english': 'little planet walk',
-	'japanese': 'リトルプラネットウォーク',
+	'english': "willa's world",
+	'japanese': 'ウィラの世界',
 };
 
 function NavBar(props) {
